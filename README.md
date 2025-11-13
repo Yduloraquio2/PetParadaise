@@ -1,2 +1,2 @@
-# PetParadaise
-Pagina web de accesorios para animales domesticos
+# REFUGIOANIMAL
+Blog sobre rescate y adopcion de animales.
